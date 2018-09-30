@@ -69,3 +69,11 @@ In an effort to better document how to use the various items in this mod, here i
  - Various token items.
 	 - Have no recipe, intended to be used for things like quest completion
  - Copper, Silver and Gold coins
+ - Coin pouch
+	 - Store the coins players collect in one place.  Continuously expands as you reach a stack in each slot.
+	 - Will auto-collect coins you pick up from the ground
+ - Key Ring
+	 - Stores any keys you pick up, continuously expands for new keys
+	 - Will auto-collect keys picked up from the ground
+
+ - All items can be enabled or disabled in the mod config.
