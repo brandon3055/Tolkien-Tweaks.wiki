@@ -65,6 +65,13 @@ In an effort to better document how to use the various items in this mod, here i
 	 - Palantir turns into a shard, ring turns in to a soul
 	 - Location is the same for each item, can be set in mod config
 
+**Spawner**
+ - Can be right clicked with any block to mask it.
+ - Right click with open hand to open GUI
+	 - GUI allows for customization of spawn amounts as well as various time settings.
+		 - Some of the main settings are to ignore player and spawn requirements
+ - Command /bcore_util eggify while looking at any mob into a spawn egg, this even works on complex mobs like CustomNPC mob!
+
 **Miscellaneous items**
  - Various token items.
 	 - Have no recipe, intended to be used for things like quest completion
