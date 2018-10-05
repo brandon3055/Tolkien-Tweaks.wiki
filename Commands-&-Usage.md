@@ -80,10 +80,15 @@ In an effort to better document how to use the various items in this mod, here i
  - Various token items.
 	 - Have no recipe, intended to be used for things like quest completion
  - Copper, Silver and Gold coins
+	 - ![Bronze Coin](https://github.com/brandon3055/Tolkien-Tweaks/blob/master/src/main/resources/assets/tolkientweaks/textures/items/brons_coin.png?raw=true)
+	 - ![Silver Coin](https://github.com/brandon3055/Tolkien-Tweaks/blob/master/src/main/resources/assets/tolkientweaks/textures/items/silver_coin.png?raw=true)
+	 - ![Gold Coin](https://github.com/brandon3055/Tolkien-Tweaks/blob/master/src/main/resources/assets/tolkientweaks/textures/items/gold_coin.png?raw=true)
  - Coin pouch
+	 - ![Coin Pouch](https://github.com/brandon3055/Tolkien-Tweaks/blob/master/src/main/resources/assets/tolkientweaks/textures/items/coin_pouch.png?raw=true)
 	 - Store the coins players collect in one place.  Continuously expands as you reach a stack in each slot.
 	 - Will auto-collect coins you pick up from the ground
  - Key Ring
+	 - ![Key Ring](https://github.com/brandon3055/Tolkien-Tweaks/blob/master/src/main/resources/assets/tolkientweaks/textures/items/key_ring.png?raw=true)
 	 - Stores any keys you pick up, continuously expands for new keys
 	 - Will auto-collect keys picked up from the ground
 
