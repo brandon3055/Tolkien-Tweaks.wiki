@@ -67,6 +67,10 @@ In an effort to better document how to use the various items in this mod, here i
 
 **Spawner**
  - Can be right clicked with any block to mask it.
+ - Can be right clicked with any spawn egg to add entity to spawn list.
+         - Multiple entities can be added and they will randomly spawn from the list and the more often an entity shows up in the list, the more often it will spawn.
+         - Shift right-click to remove entities from the spawn list.
+ - Can be right clicked with any block to mask it.
  - Right click with open hand to open GUI
 	 - GUI allows for customization of spawn amounts as well as various time settings.
 		 - Some of the main settings are to ignore player and spawn requirements
