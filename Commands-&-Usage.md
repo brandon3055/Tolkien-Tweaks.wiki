@@ -93,4 +93,8 @@ In an effort to better document how to use the various items in this mod, here i
 	 - Stores any keys you pick up, continuously expands for new keys
 	 - Will auto-collect keys picked up from the ground
 
+**TT Command**
+ - JSON file to list commands to run based on chat
+
+
  - All items can be enabled or disabled in the mod config.
