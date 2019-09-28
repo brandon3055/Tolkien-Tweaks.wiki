@@ -95,6 +95,7 @@ In an effort to better document how to use the various items in this mod, here i
 
 **TT Command**
  - JSON file to list commands to run based on chat
+ - This allows you to set words or phrases typed in chat to trigger commands based on criteria (read the json file in the config directory for more instructions)
 
 
  - All items can be enabled or disabled in the mod config.
